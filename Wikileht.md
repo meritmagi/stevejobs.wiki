@@ -18,7 +18,7 @@ Tiimisisene tööjaotus oli vastavalt:
 # Millised raskused esinesid? Mida õppisite?
 
 Ükski meie meeskonnakaaslane polnud varem tuttav versioonihaldustarkvara Git'iga, kuid kui mõned videod vaadatud said ja foorumitest tarkusi loetud, siis oli edasine juba lihtsamini.  Idee leidmine oli samuti omamoodi raskus, kuna võimalusi oli palju ja piirid pea et puudusid. 
-Kõige rohkem aega võttis just Git'i arusaamine ja sellega kohanemine, mitte kõikidel tiimiliikmetel töötas see korrektselt. Seega muutus ka tööjaotus,Laura tegeles koodikirjutamisega, Merit ja Karina hakkavad vebilehte esitama. 
-Projekti raames õppisime kasutama Git'i, CSSi, HTMLi, JavaSctipti, uurisime üldised nõuded veebilehe koostamiseks. 
+Kõige rohkem aega võttis just Git'i arusaamine ja sellega kohanemine, mitte kõikidel tiimiliikmetel töötas see korrektselt,tööjaotus muutus ka natuke. 
+Projekti raames õppisime kasutama Git'i, CSSi, HTMLi, JavaSctipti, kuidas neid omavahel siduda ja tööle panna.Samuti uurisime üldised nõuded veebilehe koostamiseks. 
 
 
